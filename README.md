@@ -12,6 +12,8 @@
 
 ## Why this exists
 
+[ Learning from Karpathy's awesome tutorial ] 
+
 `makemore` is a hands-on notebook for understanding the simplest useful language model: a **bigram model**.
 
 It learns which characters tend to follow one another, stores those patterns in a probability table, and uses weighted sampling to generate new names.
